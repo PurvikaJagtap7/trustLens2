@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+ :root {
+  --color-bg: #020617;
+  --color-card: #020617;
+  --color-border: #1e293b;
+  --color-accent: #6366f1;
+  --color-accent-soft: rgba(99, 102, 241, 0.16);
+  --color-success: #22c55e;
+  --color-warning: #eab308;
+  --color-danger: #ef4444;
+  --color-muted: #64748b;
+
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  --shadow-card: 0 18px 45px rgba(15, 23, 42, 0.8);
+  --shadow-card-soft: 0 10px 30px rgba(15, 23, 42, 0.6);
+}
+
+body {
+  @apply bg-bg text-slate-100;
+}
+
